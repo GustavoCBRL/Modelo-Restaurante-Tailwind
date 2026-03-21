@@ -6,7 +6,6 @@ Um template moderno e totalmente responsivo para restaurantes, desenvolvido com 
 
 - 🎨 **Design Moderno**: Interface elegante com gradientes e animações suaves
 - 📱 **Totalmente Responsivo**: Otimizado para desktop, tablet e mobile
-- 🌙 **Modo Escuro**: Suporte completo a dark mode
 - 🍕 **Cardápio Dinâmico**: Integração com API externa para exibição de pratos
 - 📝 **Sistema de Reservas**: Formulário com validação completa
 - ⚡ **Performance Otimizada**: SSR e otimizações do Next.js 16
