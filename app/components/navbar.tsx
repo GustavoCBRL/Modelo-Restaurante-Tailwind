@@ -35,7 +35,7 @@ export function Navbar() {
             <Link
               href="/"
               className={`transition-colors ${
-                isActive('/') ? 'text-orange-500' : 'text-gray-700 hover:text-amber-800'
+                isActive('/') ? 'text-orange-500' : 'text-gray-700 hover:text-orange-500'
               }`}
             >
               Início
@@ -96,9 +96,7 @@ export function Navbar() {
               <Link
                 href="/reserva"
                 onClick={() => setIsMenuOpen(false)}
-                className={`text-left transition-colors ${
-                  isActive('/reserva') ? 'text-white' : 'text-gray-700 hover:text-orange-500'
-                }`}
+                className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded-lg transition-colors"
               >
                 <button  className="bg-orange-500 hover:bg-orange-600 rounded px-8 w-full">
                   Reservas

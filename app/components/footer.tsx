@@ -27,7 +27,7 @@ export default function Footer() {
           <h4 className="text-lg font-semibold text-white">Navegação</h4>
           <ul className="space-y-2 text-sm text-slate-400">
             <li><Link href="/cardapio" className="hover:text-orange-500 transition">Nosso Cardápio</Link></li>
-            <li><Link href="/reservas" className="hover:text-orange-500 transition">Reservar Mesa</Link></li>
+            <li><Link href="/reserva" className="hover:text-orange-500 transition">Reservar Mesa</Link></li>
             <li><Link href="/eventos" className="hover:text-orange-500 transition">Eventos Privados</Link></li>
             <li><Link href="/carreiras" className="hover:text-orange-500 transition">Trabalhe Conosco</Link></li>
           </ul>
@@ -37,9 +37,9 @@ export default function Footer() {
         <div className="space-y-4">
           <h4 className="text-lg font-semibold text-white">Contato</h4>
           <ul className="space-y-3 text-sm text-slate-400">
-            <li className="flex items-center gap-2"><MapPin size={16} className="text-orange-500" /> Setor de Clubes Norte, Brasília</li>
+            <li className="flex items-center gap-2"><MapPin size={16} className="text-orange-500" /> Endereço Exemplo</li>
             <li className="flex items-center gap-2"><Phone size={16} className="text-orange-500" /> (61) 99999-9999</li>
-            <li className="flex items-center gap-2"><Mail size={16} className="text-orange-500" /> contato@saborearte.com.br</li>
+            <li className="flex items-center gap-2"><Mail size={16} className="text-orange-500" /> contato@restaurantemais.com.br</li>
           </ul>
         </div>
 
