@@ -27,13 +27,16 @@ import { z } from "zod";
  */
 
 
-export const reservationSchema = z.object({
-  name: z.string().min(3, "O nome deve ter pelo menos 3 caracteres"),
-  email: z.string().email("E-mail inválido"),
-  phone: z.string().min(10, "Informe um telefone válido"),
-  date: z.string().min(1, "Selecione uma data"),
-  guests: z.string().min(1, "Selecione o número de pessoas"),
-  occasion: z.string().optional(),
+// Adicione ao final do arquivo schemas.ts
+export const cadastroSchema = z.object({
+  nome: z.string().min(2, "Nome deve ter pelo menos 2 caracteres"),
+  email: z.string().email("Email inválido"),
+  telefone: z.string().min(10, "Telefone deve ter pelo menos 10 dígitos").optional(),
+  senha: z.string().min(6, "Senha deve ter pelo menos 6 caracteres"),
+  confirmarSenha: z.string()
+}).refine(data => data.senha === data.confirmarSenha, {
+  message: "Senhas não coincidem",
+  path: ["confirmarSenha"]
 });
 
-type ReservationForm = z.infer<typeof reservationSchema>;
+export type CadastroForm = z.infer<typeof cadastroSchema>;

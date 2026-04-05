@@ -59,6 +59,16 @@ export function Navbar() {
                 Reservas
               </button>
             </Link>
+            <Link
+              href="/login"
+              className={`transition-colors ${
+                isActive('/reserva') ? 'text-gray-800' : 'text-gray-800 hover:text-white'
+              }`}
+            >
+              <button className="bg-slate-800 hover:bg-slate-600 text-white px-6 py-2 rounded-lg transition-colors">
+                Login
+              </button>
+            </Link>
             
           </nav>
 
